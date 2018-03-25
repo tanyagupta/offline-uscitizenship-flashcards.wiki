@@ -8,36 +8,27 @@ Contributions can be code, documentation and any minor revisions that are needed
 
 * Open an issue
 
-* Take a look at the open issues and find one you can tackle.
+* Look at any issue that looks interesting
 
-* Locate and fix bugs.
+* If you find bugs, fix them
 
-* Implement innovative and awesome new features.
-
-* Help to improve tooling and testing.
+* Any new functionality on this app would be great
 
 ### Newcomers can:
 
 * Suggest new issue labels
 
-* Go through the open issues and suggest closing old ones.
-
 * Help to fix or improve the project's documentation.
 
 * Contribute to the project's wiki
 
-### Designers can:
+### Anyone with a sense for design can:
 
-* Design wire frames, mock-ups, graphical assets, and logos.
+* Help with graphics, css and logos
 
 ## How to Contribute
 
-If you'd like to contribute, a good place to start is by searching through the issues and pull requests to see if someone else had a similar idea or question.
-
-If you don't see your idea listed, and you think it fits into the goals of the project, you should:
-
-* **Minor Contribution _(e.g., typo fix)_:** Open a pull request
-* **Major Contribution _(e.g., new feature)_:** Start by opening an issue first. That way, other people can weigh in on the discussion and planning before you do any work.
+If you'd like to contribute, please look at the issues, or open an issue. If it is a major change, definitely open an issue so we can discuss
 
 To start making a contribution:
 
@@ -72,8 +63,6 @@ To start making a contribution:
    ```
 
 1. Make your contribution to the project code.
-
-1. Write or adapt tests as needed.
 
 1. Add or change documentation as needed.
 
