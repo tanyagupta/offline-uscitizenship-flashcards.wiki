@@ -8,7 +8,7 @@ Contributions can be code, documentation and any minor revisions that are needed
 
 * Open an issue
 
-* Take a look at the [open issues][issues] and find one you can tackle.
+* Take a look at the open issues and find one you can tackle.
 
 * Locate and fix bugs.
 
@@ -20,11 +20,11 @@ Contributions can be code, documentation and any minor revisions that are needed
 
 * Suggest new issue labels
 
-* Go through the [open issues][issues] and suggest closing old ones.
+* Go through the open issues and suggest closing old ones.
 
 * Help to fix or improve the project's documentation.
 
-* Contribute to the project's [Wiki][wiki].
+* Contribute to the project's wiki
 
 ### Designers can:
 
@@ -32,7 +32,7 @@ Contributions can be code, documentation and any minor revisions that are needed
 
 ## How to Contribute
 
-If you'd like to contribute, a good place to start is by searching through the [issues][issues] and [pull requests][pull-requests] to see if someone else had a similar idea or question.
+If you'd like to contribute, a good place to start is by searching through the issues and pull requests to see if someone else had a similar idea or question.
 
 If you don't see your idea listed, and you think it fits into the goals of the project, you should:
 
