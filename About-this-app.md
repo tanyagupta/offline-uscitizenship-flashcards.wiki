@@ -1,6 +1,6 @@
 # Background
 This app was built as part of coursework for Udacity's Grow with Google Scholarship
-
+![gwg](https://cdn-images-1.medium.com/max/800/1*4xthhznH--TzeiXiYhk5yA.png)
 # Technologies used
 ## Backend
 The backend from where information such as capitals, questions etc are derived is a sheets file, which is serving JSON data
