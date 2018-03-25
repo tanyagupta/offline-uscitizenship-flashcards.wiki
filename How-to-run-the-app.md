@@ -1,4 +1,4 @@
-# How to run the app
+
 ## Basics
 The app is currently hosted on Github pages. Check it out [here](https://tanyagupta.github.io/citi-app-demo/index.html)
 Click the start button to get started
