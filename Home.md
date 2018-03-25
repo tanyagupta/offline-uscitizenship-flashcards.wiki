@@ -6,3 +6,4 @@ This app helps prospective US citizens prepare for their Civics Test. There are 
 - [How to use this app](How-to-run-the-app)
 - [Lighthouse ratings for this app](Lighthouse-scores-for-this-app)
 
+![Civics App](https://raw.githubusercontent.com/tanyagupta/offline-uscitizenship-flashcards/development/docs/civics.png)
