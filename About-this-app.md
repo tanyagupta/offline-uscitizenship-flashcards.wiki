@@ -1,6 +1,7 @@
 # Technologies used
 ## Backend
 The backend from where information such as capitals, questions etc are derived is a sheets file, which is serving JSON data
+
 ## Progressive Web App
 This is a progressive web app that is storing data about questions, answers, politicians, and capital and caching all relevant files
 
@@ -23,3 +24,11 @@ The cache API is storing assets such as:
 - Manifest.json
 
 The cache api deletes unused caches
+
+### Languages/Libraries/Frameworks
+- Javascript
+- jQuery
+- HTML/CSS
+
+### Hosting
+Hosted on [Github pages](https://tanyagupta.github.io/citi-app-demo/index.html)
