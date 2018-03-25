@@ -1,1 +1,1 @@
-See [intro to Git](https://github.com/tanyagupta/codeblogs/blob/development/githubHowTos/howto.md)
+See [intro to Git/Github](https://github.com/tanyagupta/codeblogs/blob/development/githubHowTos/howto.md)
