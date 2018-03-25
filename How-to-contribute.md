@@ -1,4 +1,4 @@
-# Welcome!
+## Welcome!
 Thanks for your interest in contributing to this repo. Please feel free to propose code revisions and enhancements
 
 ## Types of Contributions
