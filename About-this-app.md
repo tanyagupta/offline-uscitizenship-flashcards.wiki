@@ -1,3 +1,6 @@
+# Background
+This app was built as part of coursework for Udacity's Grow with Google Scholarship
+
 # Technologies used
 ## Backend
 The backend from where information such as capitals, questions etc are derived is a sheets file, which is serving JSON data
@@ -16,14 +19,14 @@ There are idb methods written to store and access data
 A service worker has been created and is running in the background when the app starts
 
 ### Cache API
-The cache API is storing assets such as:
+The Cache API is storing assets such as:
 - Fonts
 - 404 and a "not cached" page
 - Libraries
 - Script file
 - Manifest.json
 
-The cache api deletes unused caches
+The Cache api is used to delete unused caches
 
 ### Languages/Libraries/Frameworks
 - Javascript
