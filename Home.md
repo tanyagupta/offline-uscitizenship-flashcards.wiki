@@ -5,5 +5,6 @@ This app helps prospective US citizens prepare for their Civics Test. There are 
 - [How to contribute](How-to-contribute) 
 - [How to use this app](How-to-run-the-app)
 - [Lighthouse ratings for this app](Lighthouse-scores-for-this-app)
+- [How to get started with open source](https://github.com/tanyagupta/codeblogs/blob/development/githubHowTos/howto.md)
 
 ![Civics App](https://raw.githubusercontent.com/tanyagupta/offline-uscitizenship-flashcards/development/docs/civics.png)
